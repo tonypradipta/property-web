@@ -17,7 +17,7 @@ const properties = [
     image: image1,
     price: "$950,000",
     title: "Elegant Coastal Villa",
-    location: "123 Luxury Lane, Beverly Hills",
+    location: "123 Jimbaran, Jimbaran",
     description:
       "An elegant coastal villa with panoramic ocean views, featuring a spacious terrace and luxurious interiors.",
     beds: 4,
@@ -30,7 +30,7 @@ const properties = [
     image: image2,
     price: "$1,450,000",
     title: "Beachfront Paradise",
-    location: "456 Beach Drive, Malibu",
+    location: "123 Jimbaran, Jimbaran",
     description:
       "A stunning beachfront property with direct access to the sand, perfect for sunbathing and water sports.",
     beds: 5,
@@ -43,7 +43,7 @@ const properties = [
     image: image3,
     price: "$850,000",
     title: "Modern Urban Loft",
-    location: "789 City Center, Downtown",
+    location: "123 Jimbaran, Jimbaran",
     description:
       "A modern loft in the heart of the city, featuring high ceilings and an open floor plan with stylish finishes.",
     beds: 3,
@@ -56,7 +56,7 @@ const properties = [
     image: image4,
     price: "$1,100,000",
     title: "Charming Mountain Retreat",
-    location: "321 Highland Road, Hollywood Hills",
+    location: "123 Jimbaran, Jimbaran",
     description:
       "A charming retreat nestled in the mountains, offering breathtaking views and a cozy fireplace for winter nights.",
     beds: 4,
@@ -69,7 +69,7 @@ const properties = [
     image: image5,
     price: "$1,800,000",
     title: "Smart Luxury Home",
-    location: "567 Tech Avenue, Silicon Valley",
+    location: "123 Ubud, Ubud",
     description:
       "A state-of-the-art smart home with cutting-edge technology and eco-friendly features, designed for modern living.",
     beds: 6,
@@ -82,7 +82,7 @@ const properties = [
     image: image6,
     price: "$700,000",
     title: "Family-Friendly Haven",
-    location: "890 Suburban Lane, Santa Monica",
+    location: "123 Ubud, Ubud",
     description:
       "A family-friendly haven with a large backyard, perfect for kids and pets, located in a quiet neighborhood.",
     beds: 3,
@@ -94,8 +94,8 @@ const properties = [
     id: 7,
     image: image7,
     price: "$720,000",
-    title: "Cozy Cottage Retreat",
-    location: "890 Suburban Lane, Santa Monica",
+    title: "123 Ubud, Ubud",
+    location: "123 Ubud, Ubud",
     description:
       "A cozy cottage retreat with a charming garden, ideal for relaxing weekends and family gatherings.",
     beds: 3,
@@ -108,7 +108,7 @@ const properties = [
     image: image8,
     price: "$740,000",
     title: "Stylish Family Home",
-    location: "890 Suburban Lane, Santa Monica",
+    location: "123 Ubud, Ubud",
     description:
       "A stylish family home with modern amenities and a spacious layout, perfect for entertaining guests.",
     beds: 3,
@@ -121,7 +121,7 @@ const properties = [
     image: image9,
     price: "$760,000",
     title: "Chic Suburban Retreat",
-    location: "890 Suburban Lane, Santa Monica",
+    location: "123 Canggu, Canggu",
     description:
       "A chic suburban retreat with a contemporary design, featuring a large deck for outdoor entertaining.",
     beds: 3,
@@ -134,7 +134,7 @@ const properties = [
     image: image10,
     price: "$780,000",
     title: "Elegant Family Residence",
-    location: "890 Suburban Lane, Santa Monica",
+    location: "123 Canggu, Canggu",
     description:
       "An elegant family residence with spacious living areas and a beautifully landscaped yard, perfect for family life.",
     beds: 3,
@@ -147,7 +147,7 @@ const properties = [
     image: image11,
     price: "$800,000",
     title: "Charming Craftsman Home",
-    location: "890 Suburban Lane, Santa Monica",
+    location: "123 Canggu, Canggu",
     description:
       "A charming craftsman home with original woodwork and a welcoming front porch, ideal for family gatherings.",
     beds: 3,
@@ -160,7 +160,7 @@ const properties = [
     image: image12,
     price: "$820,000",
     title: "Spacious Family Retreat",
-    location: "890 Suburban Lane, Santa Monica",
+    location: "123 Canggu, Canggu",
     description:
       "A spacious family retreat with ample room for everyone, featuring a large backyard and a cozy atmosphere.",
     beds: 3,
